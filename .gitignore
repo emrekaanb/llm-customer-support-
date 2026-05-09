@@ -1,0 +1,50 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.swp
+
+## Build artefacts
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+publish/
+artifacts/
+
+## Rider / VS Code
+.idea/
+.vscode/
+*.iml
+
+## Secrets
+appsettings.Development.json
+appsettings.Local.json
+.env
+*.pfx
+secrets.json
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Test
+TestResults/
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+
+## NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+## Docker
+.docker/
